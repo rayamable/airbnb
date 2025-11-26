@@ -1,0 +1,20 @@
+current directory: /Users/rayamable/airbnb/vendor/bundle/ruby/3.2.0/gems/stringio-3.1.8/ext/stringio
+/Users/rayamable/.rbenv/versions/3.2.2/bin/ruby extconf.rb
+checking for rb_io_mode_t in ruby/io.h... no
+creating Makefile
+
+current directory: /Users/rayamable/airbnb/vendor/bundle/ruby/3.2.0/gems/stringio-3.1.8/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20251126-11106-ynmawg sitelibdir\=./.gem.20251126-11106-ynmawg clean
+
+current directory: /Users/rayamable/airbnb/vendor/bundle/ruby/3.2.0/gems/stringio-3.1.8/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20251126-11106-ynmawg sitelibdir\=./.gem.20251126-11106-ynmawg
+compiling stringio.c
+linking shared-object stringio.bundle
+ld: warning: -undefined dynamic_lookup may not work with chained fixups
+
+current directory: /Users/rayamable/airbnb/vendor/bundle/ruby/3.2.0/gems/stringio-3.1.8/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20251126-11106-ynmawg sitelibdir\=./.gem.20251126-11106-ynmawg install
+/usr/bin/install -c -m 0755 stringio.bundle ./.gem.20251126-11106-ynmawg
+
+current directory: /Users/rayamable/airbnb/vendor/bundle/ruby/3.2.0/gems/stringio-3.1.8/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20251126-11106-ynmawg sitelibdir\=./.gem.20251126-11106-ynmawg clean

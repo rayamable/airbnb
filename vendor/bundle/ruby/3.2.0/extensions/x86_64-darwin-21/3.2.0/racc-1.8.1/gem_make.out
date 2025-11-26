@@ -1,0 +1,19 @@
+current directory: /Users/rayamable/airbnb/vendor/bundle/ruby/3.2.0/gems/racc-1.8.1/ext/racc/cparse
+/Users/rayamable/.rbenv/versions/3.2.2/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /Users/rayamable/airbnb/vendor/bundle/ruby/3.2.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20251126-11106-18w2mj sitelibdir\=./.gem.20251126-11106-18w2mj clean
+
+current directory: /Users/rayamable/airbnb/vendor/bundle/ruby/3.2.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20251126-11106-18w2mj sitelibdir\=./.gem.20251126-11106-18w2mj
+compiling cparse.c
+linking shared-object racc/cparse.bundle
+ld: warning: -undefined dynamic_lookup may not work with chained fixups
+
+current directory: /Users/rayamable/airbnb/vendor/bundle/ruby/3.2.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20251126-11106-18w2mj sitelibdir\=./.gem.20251126-11106-18w2mj install
+/usr/bin/install -c -m 0755 cparse.bundle ./.gem.20251126-11106-18w2mj/racc
+
+current directory: /Users/rayamable/airbnb/vendor/bundle/ruby/3.2.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20251126-11106-18w2mj sitelibdir\=./.gem.20251126-11106-18w2mj clean

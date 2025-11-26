@@ -1,0 +1,25 @@
+current directory: /Users/rayamable/airbnb/vendor/bundle/ruby/3.2.0/gems/date-3.5.0/ext/date
+/Users/rayamable/.rbenv/versions/3.2.2/bin/ruby extconf.rb
+checking for rb_category_warn()... yes
+checking for timezone in time.h with  -Werror... yes
+checking for altzone in time.h with  -Werror... no
+creating Makefile
+
+current directory: /Users/rayamable/airbnb/vendor/bundle/ruby/3.2.0/gems/date-3.5.0/ext/date
+make DESTDIR\= sitearchdir\=./.gem.20251126-11106-pg12q sitelibdir\=./.gem.20251126-11106-pg12q clean
+
+current directory: /Users/rayamable/airbnb/vendor/bundle/ruby/3.2.0/gems/date-3.5.0/ext/date
+make DESTDIR\= sitearchdir\=./.gem.20251126-11106-pg12q sitelibdir\=./.gem.20251126-11106-pg12q
+compiling date_core.c
+compiling date_parse.c
+compiling date_strftime.c
+compiling date_strptime.c
+linking shared-object date_core.bundle
+ld: warning: -undefined dynamic_lookup may not work with chained fixups
+
+current directory: /Users/rayamable/airbnb/vendor/bundle/ruby/3.2.0/gems/date-3.5.0/ext/date
+make DESTDIR\= sitearchdir\=./.gem.20251126-11106-pg12q sitelibdir\=./.gem.20251126-11106-pg12q install
+/usr/bin/install -c -m 0755 date_core.bundle ./.gem.20251126-11106-pg12q
+
+current directory: /Users/rayamable/airbnb/vendor/bundle/ruby/3.2.0/gems/date-3.5.0/ext/date
+make DESTDIR\= sitearchdir\=./.gem.20251126-11106-pg12q sitelibdir\=./.gem.20251126-11106-pg12q clean

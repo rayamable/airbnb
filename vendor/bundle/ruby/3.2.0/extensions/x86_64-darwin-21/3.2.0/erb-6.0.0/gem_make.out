@@ -1,0 +1,20 @@
+current directory: /Users/rayamable/airbnb/vendor/bundle/ruby/3.2.0/gems/erb-6.0.0/ext/erb/escape
+/Users/rayamable/.rbenv/versions/3.2.2/bin/ruby extconf.rb
+checking for rb_ext_ractor_safe() in ruby.h... yes
+creating Makefile
+
+current directory: /Users/rayamable/airbnb/vendor/bundle/ruby/3.2.0/gems/erb-6.0.0/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20251126-11106-naiqyl sitelibdir\=./.gem.20251126-11106-naiqyl clean
+
+current directory: /Users/rayamable/airbnb/vendor/bundle/ruby/3.2.0/gems/erb-6.0.0/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20251126-11106-naiqyl sitelibdir\=./.gem.20251126-11106-naiqyl
+compiling escape.c
+linking shared-object erb/escape.bundle
+ld: warning: -undefined dynamic_lookup may not work with chained fixups
+
+current directory: /Users/rayamable/airbnb/vendor/bundle/ruby/3.2.0/gems/erb-6.0.0/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20251126-11106-naiqyl sitelibdir\=./.gem.20251126-11106-naiqyl install
+/usr/bin/install -c -m 0755 escape.bundle ./.gem.20251126-11106-naiqyl/erb
+
+current directory: /Users/rayamable/airbnb/vendor/bundle/ruby/3.2.0/gems/erb-6.0.0/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20251126-11106-naiqyl sitelibdir\=./.gem.20251126-11106-naiqyl clean

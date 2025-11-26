@@ -1,0 +1,30 @@
+current directory: /Users/rayamable/airbnb/vendor/bundle/ruby/3.2.0/gems/rbs-3.9.5/ext/rbs_extension
+/Users/rayamable/.rbenv/versions/3.2.2/bin/ruby extconf.rb
+/Users/rayamable/.rbenv/versions/3.2.2/bin/ruby: warning: Ruby was built without YJIT support. You may need to install rustc to build Ruby with YJIT.
+checking for whether -std=gnu99 is accepted as CFLAGS... yes
+creating Makefile
+
+current directory: /Users/rayamable/airbnb/vendor/bundle/ruby/3.2.0/gems/rbs-3.9.5/ext/rbs_extension
+make DESTDIR\= sitearchdir\=./.gem.20251126-16516-8vn80 sitelibdir\=./.gem.20251126-16516-8vn80 clean
+
+current directory: /Users/rayamable/airbnb/vendor/bundle/ruby/3.2.0/gems/rbs-3.9.5/ext/rbs_extension
+make DESTDIR\= sitearchdir\=./.gem.20251126-16516-8vn80 sitelibdir\=./.gem.20251126-16516-8vn80
+compiling ./../../src/constants.c
+compiling ./../../src/ruby_objs.c
+compiling ./../../src/util/rbs_constant_pool.c
+compiling lexer.c
+compiling lexstate.c
+compiling location.c
+compiling main.c
+compiling parser.c
+compiling parserstate.c
+compiling unescape.c
+linking shared-object rbs_extension.bundle
+ld: warning: -undefined dynamic_lookup may not work with chained fixups
+
+current directory: /Users/rayamable/airbnb/vendor/bundle/ruby/3.2.0/gems/rbs-3.9.5/ext/rbs_extension
+make DESTDIR\= sitearchdir\=./.gem.20251126-16516-8vn80 sitelibdir\=./.gem.20251126-16516-8vn80 install
+/usr/bin/install -c -m 0755 rbs_extension.bundle ./.gem.20251126-16516-8vn80
+
+current directory: /Users/rayamable/airbnb/vendor/bundle/ruby/3.2.0/gems/rbs-3.9.5/ext/rbs_extension
+make DESTDIR\= sitearchdir\=./.gem.20251126-16516-8vn80 sitelibdir\=./.gem.20251126-16516-8vn80 clean
